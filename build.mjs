@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import vm from 'node:vm';
 
 const rootDir = '/Users/gagik/.gemini/antigravity/scratch/sirovartsakhits';
 const rawDir = path.join(rootDir, 'raw-export');
@@ -164,8 +165,15 @@ function renderElement(el) {
     const cropping = String(getProp(cf0, '<!CROPPING!>') || '0');
     let images = [];
     const rawSet = getProp(cf0, '<!IMAGESET!>');
-    if (rawSet) {
-      try { images = JSON.parse(rawSet); } catch {}
+    if (rawSet && rawSet.trim()) {
+      try {
+        images = JSON.parse(rawSet);
+      } catch {
+        try {
+          const parsed = vm.runInNewContext(`(${rawSet})`, Object.create(null), { timeout: 100 });
+          if (Array.isArray(parsed)) images = parsed;
+        } catch {}
+      }
     }
     if (!images.length) return '';
     const aspectClass = cropping === '2' ? 'sa-gallery-square' : cropping === '1' ? 'sa-gallery-rect' : 'sa-gallery-natural';
@@ -588,6 +596,8 @@ h1, h2, h3 {
 
 h2.wsite-content-title {
   font-size: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
 }
 
 .paragraph {

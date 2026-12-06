@@ -189,6 +189,8 @@ h1, h2, h3 {
 
 h2.wsite-content-title {
   font-size: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
 }
 
 .paragraph {
