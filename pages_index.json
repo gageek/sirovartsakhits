@@ -1,0 +1,401 @@
+[
+  {
+    "id": "203178938711975800",
+    "title": "Գլխավոր էջ",
+    "oldWeeblySlug": "index",
+    "newFile": "index.html",
+    "inTopNav": true
+  },
+  {
+    "id": "625311510807554477",
+    "title": "Կատեգորիաներ",
+    "oldWeeblySlug": "134313771407138113791400140813871377139813811408",
+    "newFile": "categories.html",
+    "inTopNav": true
+  },
+  {
+    "id": "733448820128567938",
+    "title": "Ձեռագործ իրեր",
+    "oldWeeblySlug": "13451381140413771379140014081390-1387140813811408",
+    "newFile": "handmade.html",
+    "inTopNav": true
+  },
+  {
+    "id": "286026148828816950",
+    "title": "Dianna's toys",
+    "oldWeeblySlug": "diannas-toys",
+    "newFile": "diannas-toys.html",
+    "inTopNav": false
+  },
+  {
+    "id": "466523662678255437",
+    "title": "Anush handmade toys",
+    "oldWeeblySlug": "anush-handmade-toys",
+    "newFile": "anush-handmade-toys.html",
+    "inTopNav": false
+  },
+  {
+    "id": "782128938507519245",
+    "title": "Այա",
+    "oldWeeblySlug": "132913971377",
+    "newFile": "aya.html",
+    "inTopNav": false
+  },
+  {
+    "id": "688947031333271033",
+    "title": "Lara Toys",
+    "oldWeeblySlug": "lara-toys",
+    "newFile": "lara-toys.html",
+    "inTopNav": false
+  },
+  {
+    "id": "640613418566785075",
+    "title": "Israelyan_art",
+    "oldWeeblySlug": "israelyan_art",
+    "newFile": "israelyan-art.html",
+    "inTopNav": false
+  },
+  {
+    "id": "743132948759493982",
+    "title": "Պատվերով գործվածքներ",
+    "oldWeeblySlug": "13541377140714061381140814001406-13791400140813901406137713901412139813811408",
+    "newFile": "patverov-gortsvatskner.html",
+    "inTopNav": false
+  },
+  {
+    "id": "540016234442412110",
+    "title": "Անահիտ",
+    "oldWeeblySlug": "132913981377139213871407",
+    "newFile": "anahit.html",
+    "inTopNav": false
+  },
+  {
+    "id": "708657260707695450",
+    "title": "Ստելկա",
+    "oldWeeblySlug": "135714071381138813911377",
+    "newFile": "stelka.html",
+    "inTopNav": false
+  },
+  {
+    "id": "316774225915065671",
+    "title": "արթ սարեր",
+    "oldWeeblySlug": "137714081385-14051377140813811408",
+    "newFile": "art-sarer.html",
+    "inTopNav": false
+  },
+  {
+    "id": "413423297158767499",
+    "title": "Phoenix_Accessoria",
+    "oldWeeblySlug": "phoenix_accessoria",
+    "newFile": "phoenix-accessoria.html",
+    "inTopNav": false
+  },
+  {
+    "id": "908773390314675144",
+    "title": "Artsakyan arvest",
+    "oldWeeblySlug": "artsakyan-arvest",
+    "newFile": "artsakyan-arvest.html",
+    "inTopNav": false
+  },
+  {
+    "id": "808870804970576904",
+    "title": "տայա թոյս",
+    "oldWeeblySlug": "1407137713971377-1385140013971405",
+    "newFile": "taya-toys.html",
+    "inTopNav": false
+  },
+  {
+    "id": "550851295450654934",
+    "title": "Creative",
+    "oldWeeblySlug": "creative",
+    "newFile": "creative.html",
+    "inTopNav": false
+  },
+  {
+    "id": "402976357392826535",
+    "title": "Min Taqun Tegh",
+    "oldWeeblySlug": "min-taqun-tegh",
+    "newFile": "min-taqun-tegh.html",
+    "inTopNav": false
+  },
+  {
+    "id": "425491849348483729",
+    "title": "Studio Kerani",
+    "oldWeeblySlug": "studio-kerani",
+    "newFile": "studio-kerani.html",
+    "inTopNav": false
+  },
+  {
+    "id": "215161823418427123",
+    "title": "NKARE",
+    "oldWeeblySlug": "nkare",
+    "newFile": "nkare.html",
+    "inTopNav": false
+  },
+  {
+    "id": "248577186348854053",
+    "title": "Handmade Gayan",
+    "oldWeeblySlug": "handmade-gayan",
+    "newFile": "handmade-gayan.html",
+    "inTopNav": false
+  },
+  {
+    "id": "540638043349325292",
+    "title": "Taraè.studio",
+    "oldWeeblySlug": "taraegravestudio",
+    "newFile": "tarae-studio.html",
+    "inTopNav": false
+  },
+  {
+    "id": "948391832631182141",
+    "title": "ՆԱԽՇ",
+    "oldWeeblySlug": "1350132913411351",
+    "newFile": "nakhsh.html",
+    "inTopNav": false
+  },
+  {
+    "id": "317414694979734909",
+    "title": "Handmade_knits",
+    "oldWeeblySlug": "handmade_knits",
+    "newFile": "handmade-knits.html",
+    "inTopNav": false
+  },
+  {
+    "id": "699688244394548069",
+    "title": "Hayrapetyans Handemade",
+    "oldWeeblySlug": "hayrapetyans-handemade",
+    "newFile": "hayrapetyans-handemade.html",
+    "inTopNav": false
+  },
+  {
+    "id": "964384143352898674",
+    "title": "Thedavtyan.art",
+    "oldWeeblySlug": "thedavtyanart",
+    "newFile": "thedavtyan-art.html",
+    "inTopNav": false
+  },
+  {
+    "id": "332139853414636502",
+    "title": "MarՍեր",
+    "oldWeeblySlug": "mar135713811408",
+    "newFile": "marser.html",
+    "inTopNav": false
+  },
+  {
+    "id": "989094469136661496",
+    "title": "Hoghatsin Ceramics",
+    "oldWeeblySlug": "hoghatsin-ceramics",
+    "newFile": "hoghatsin-ceramics.html",
+    "inTopNav": false
+  },
+  {
+    "id": "561750411226925951",
+    "title": "Սնունդ",
+    "oldWeeblySlug": "135713981400141013981380",
+    "newFile": "food.html",
+    "inTopNav": true
+  },
+  {
+    "id": "607415016885092844",
+    "title": "Choco❤️Li",
+    "oldWeeblySlug": "choco1008465039li",
+    "newFile": "chocoli.html",
+    "inTopNav": false
+  },
+  {
+    "id": "649941832156479055",
+    "title": "Srtants",
+    "oldWeeblySlug": "srtants",
+    "newFile": "srtants.html",
+    "inTopNav": false
+  },
+  {
+    "id": "148189224469427061",
+    "title": "Հաթերք ֆուդ",
+    "oldWeeblySlug": "134413771385138114081412-1414140014101380",
+    "newFile": "haterk-foud.html",
+    "inTopNav": false
+  },
+  {
+    "id": "772515298646824521",
+    "title": "Իզա քեյք",
+    "oldWeeblySlug": "133913821377-1412138113971412",
+    "newFile": "iza-keyk.html",
+    "inTopNav": false
+  },
+  {
+    "id": "657452687895233985",
+    "title": "Մրով մեղր",
+    "oldWeeblySlug": "1348140814001406-1396138113941408",
+    "newFile": "mrov-meghr.html",
+    "inTopNav": false
+  },
+  {
+    "id": "232391683143998420",
+    "title": "Byur tea",
+    "oldWeeblySlug": "byur-tea",
+    "newFile": "byur-tea.html",
+    "inTopNav": false
+  },
+  {
+    "id": "873592298513737426",
+    "title": "Ծառայություններ",
+    "oldWeeblySlug": "134213771404137713971400141013851397140014101398139813811408",
+    "newFile": "services.html",
+    "inTopNav": false
+  },
+  {
+    "id": "973993239844929790",
+    "title": "Աքսեսուարներ",
+    "oldWeeblySlug": "132914121405138114051400141013771408139813811408",
+    "newFile": "accessories.html",
+    "inTopNav": false
+  },
+  {
+    "id": "780160980446689760",
+    "title": "Գրենական իրեր",
+    "oldWeeblySlug": "13311408138113981377139113771398-1387140813811408",
+    "newFile": "stationery.html",
+    "inTopNav": false
+  },
+  {
+    "id": "915621547200095109",
+    "title": "Ձեր բիզնեսն այստեղ",
+    "oldWeeblySlug": "134513811408-1378138713821398138114051398-137713971405140713811394",
+    "newFile": "submit-business.html",
+    "inTopNav": true
+  },
+  {
+    "id": "850937830111386567",
+    "title": "Մեր մասին",
+    "oldWeeblySlug": "134813811408-13961377140513871398",
+    "newFile": "about.html",
+    "inTopNav": true
+  },
+  {
+    "id": "594731303511964504",
+    "title": "toys_ArTi",
+    "oldWeeblySlug": "toys_arti",
+    "newFile": "toys-arti.html",
+    "inTopNav": false
+  },
+  {
+    "id": "155219944135921930",
+    "title": "Գեղ Արթ",
+    "oldWeeblySlug": "133113811394-132914081385",
+    "newFile": "gegh-art.html",
+    "inTopNav": false
+  },
+  {
+    "id": "360637076443219229",
+    "title": "Gishart",
+    "oldWeeblySlug": "gishart",
+    "newFile": "gishart.html",
+    "inTopNav": false
+  },
+  {
+    "id": "310607190800009843",
+    "title": "Բարերբեր",
+    "oldWeeblySlug": "13301377140813811408137813811408",
+    "newFile": "barerber.html",
+    "inTopNav": false
+  },
+  {
+    "id": "586496172681010616",
+    "title": "Milave shop",
+    "oldWeeblySlug": "milave-shop",
+    "newFile": "milave-shop.html",
+    "inTopNav": false
+  },
+  {
+    "id": "267858891222966949",
+    "title": "Հեղինե",
+    "oldWeeblySlug": "134413811394138713981381",
+    "newFile": "heghine.html",
+    "inTopNav": false
+  },
+  {
+    "id": "134873501728765006",
+    "title": "hamov artsakh",
+    "oldWeeblySlug": "hamov-artsakh",
+    "newFile": "hamov-artsakh.html",
+    "inTopNav": false
+  },
+  {
+    "id": "196276750686056360",
+    "title": "Փայտե հուշանվերներ",
+    "oldWeeblySlug": "13631377139714071381-139214001410139913771398140613811408139813811408",
+    "newFile": "payte-houshanverner.html",
+    "inTopNav": false
+  },
+  {
+    "id": "888691631606415323",
+    "title": "Արցախի համն ու հոտը",
+    "oldWeeblySlug": "132914081409137713891387-1392137713961398-14001410-1392140014071384",
+    "newFile": "artsakhi-hamn-ou-hoty.html",
+    "inTopNav": false
+  },
+  {
+    "id": "112212368311169896",
+    "title": "AnushHandmade",
+    "oldWeeblySlug": "anushhandmade",
+    "newFile": "anushhandmade.html",
+    "inTopNav": false
+  },
+  {
+    "id": "676817477344427401",
+    "title": "Ձեռքի աշխատանքներ",
+    "oldWeeblySlug": "13451381140414121387-13771399138913771407137713981412139813811408",
+    "newFile": "dzerki-ashkhatankner.html",
+    "inTopNav": false
+  },
+  {
+    "id": "865268955223600214",
+    "title": "Գեղ Արթ",
+    "oldWeeblySlug": "133113811394-1329140813851",
+    "newFile": "gegh-art-2.html",
+    "inTopNav": false
+  },
+  {
+    "id": "318867890387664727",
+    "title": "Artsakh honey",
+    "oldWeeblySlug": "artsakh-honey",
+    "newFile": "artsakh-honey.html",
+    "inTopNav": false
+  },
+  {
+    "id": "535567750230435803",
+    "title": "Արցախ Սվիթ",
+    "oldWeeblySlug": "13291408140913771389-1357140613871385",
+    "newFile": "artsakh-svit.html",
+    "inTopNav": false
+  },
+  {
+    "id": "942676977972261218",
+    "title": "Մի կուճիր Արցախ",
+    "oldWeeblySlug": "13481387-139114001410139513871408-13291408140913771389",
+    "newFile": "mi-kouchir-artsakh.html",
+    "inTopNav": false
+  },
+  {
+    "id": "911743584902738732",
+    "title": "Samanyan Chocolate",
+    "oldWeeblySlug": "samanyan-chocolate",
+    "newFile": "samanyan-chocolate.html",
+    "inTopNav": false
+  },
+  {
+    "id": "603139578341636656",
+    "title": "Arevo Catering",
+    "oldWeeblySlug": "arevo-catering",
+    "newFile": "arevo-catering.html",
+    "inTopNav": false
+  },
+  {
+    "id": "736996880570025380",
+    "title": "Gishart",
+    "oldWeeblySlug": "gishart1",
+    "newFile": "gishart-2.html",
+    "inTopNav": false
+  }
+]

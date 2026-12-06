@@ -1,0 +1,11 @@
+{
+  "name": "sirov-artsakhits-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Clean static site migrated from Weebly for Sirov Artsakhits (www.sirovartsakhits.com)",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "npx serve site -l 4173"
+  }
+}

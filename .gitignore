@@ -1,0 +1,4 @@
+# Local raw Weebly backup (all live assets are already inside site/uploads/)
+raw-export/
+.DS_Store
+node_modules/
