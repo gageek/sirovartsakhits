@@ -111,8 +111,8 @@ function rewriteLinksAndAssets(html) {
   out = out.replace(/\s*editable-text/gi, '');
   out = out.replace(/<weebly[^>]*>[\s\S]*?<\/weebly>/gi, '');
 
-  // Rewrite http://weebly-link/<id>
-  out = out.replace(/https?:\/\/weebly-link\/(\d+)/g, (_, targetId) => {
+  // Rewrite http://weebly-link/<id>[weeblylink_new_window]
+  out = out.replace(/https?:\/\/weebly-link\/(\d+)(?:weeblylink_new_window)?/g, (_, targetId) => {
     const target = pageById[targetId];
     return target ? target.href : '#';
   });
@@ -173,6 +173,29 @@ function renderElement(el) {
       const relUrl = String(img.url || '').replace(/^\/?uploads\//, '').replace(/^\//, '').split('?')[0];
       const src = `uploads/${relUrl}`;
       const caption = img.caption ? decodePlainText(img.caption) : '';
+      let resolvedLink = null;
+      let isExternal = false;
+      if (img.link && typeof img.link === 'string' && img.link.trim()) {
+        const rawLink = img.link.trim().replace(/weeblylink_new_window$/i, '');
+        const weeblyMatch = rawLink.match(/^https?:\/\/weebly-link\/(\d+)$/i);
+        if (weeblyMatch) {
+          const target = pageById[weeblyMatch[1]];
+          if (target) resolvedLink = target.href;
+        } else if (/^https?:\/\//i.test(rawLink)) {
+          resolvedLink = rawLink;
+          isExternal = true;
+        }
+      }
+
+      if (resolvedLink) {
+        return `<figure class="sa-gallery-item sa-gallery-card">
+        <a href="${escapeHtml(resolvedLink)}" class="sa-gallery-card-link"${isExternal ? ' target="_blank" rel="noopener noreferrer"' : ''}>
+          <img src="${escapeHtml(src)}" alt="${escapeHtml(caption || 'Business ' + (i + 1))}" loading="lazy" />
+          ${caption ? `<figcaption>${escapeHtml(caption)}</figcaption>` : ''}
+        </a>
+      </figure>`;
+      }
+
       return `<figure class="sa-gallery-item">
         <a href="${escapeHtml(src)}" class="sa-lightbox-trigger" data-caption="${escapeHtml(caption)}">
           <img src="${escapeHtml(src)}" alt="${escapeHtml(caption || 'Gallery photo ' + (i + 1))}" loading="lazy" />
@@ -700,10 +723,26 @@ hr.styled-hr {
 }
 
 .sa-gallery-item figcaption {
-  padding: 6px 8px;
-  font-size: 13px;
+  padding: 10px 10px;
+  font-size: 15px;
+  font-weight: 600;
   text-align: center;
-  color: var(--sa-muted);
+  color: var(--sa-ink);
+}
+
+.sa-gallery-card {
+  border: 1px solid var(--sa-border);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.sa-gallery-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+  border-color: var(--sa-gold);
+}
+
+.sa-gallery-card:hover figcaption {
+  color: var(--sa-crimson);
 }
 
 /* Social Buttons */
